@@ -1,9 +1,13 @@
 return {
-  "metalelf0/base16-black-metal-scheme",
-  lazy = false,
-  priority = 1000,
-  config = function()
-    vim.cmd("colorscheme base16-black-metal-venom")
-  end,
-}
+    "rose-pine/neovim",
+    name = "rose-pine",
+    config = function()
+        vim.cmd "colorscheme rose-pine"
 
+        styles = {
+            bold = true,
+            italic = true,
+            transparency = true,
+        }
+    end,
+}
